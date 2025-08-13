@@ -22,5 +22,7 @@ app.use('/range-predict', rebalancingPlanRoute);
 
 //재배치 계획 생성
 app.listen(4000, () => {
-  console.log('🚀 Express server running on http://43.201.61.111:4000');
+  console.log('🚀 Express server running on http://localhost:4000');
 })
+
+app.get('/health', (_, res) => res.send('OK'));

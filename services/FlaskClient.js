@@ -1,6 +1,6 @@
 const axios = require('axios');
 
-const FLASK_URL = process.env.FLASK_URL || 'http://43.201.61.111:5050/predict';
+const FLASK_URL = process.env.FLASK_URL || 'http://localhost:5050/predict';
 
 async function predictDemand(features) {
   try {

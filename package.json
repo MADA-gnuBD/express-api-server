@@ -17,6 +17,7 @@
     "dayjs": "^1.11.13",
     "dotenv": "^17.2.1",
     "express": "^5.1.0",
-    "holiday-kr": "^0.1.5"
+    "holiday-kr": "^0.1.5",
+    "p-limit": "^6.2.0"
   }
 }
